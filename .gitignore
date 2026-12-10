@@ -1,0 +1,35 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS files
+.DS_Store
+
+# Environment variables
+.env
+
+# Media datasets
+data/images/*
+data/audio/*
+!data/images/.gitkeep
+!data/audio/.gitkeep
+
+# Generated database files
+data/catalog.json
+data/embeddings/
+indexes/*
+!indexes/.gitkeep
+
+# Model cache
+.cache/
+models/
+
+# Temporary files
+*.tmp
+*.log
