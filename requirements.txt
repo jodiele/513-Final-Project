@@ -10,3 +10,9 @@ pillow==13.0.0
 pyparsing==3.3.3
 python-dateutil==4.0.0
 tzdata==2026.6
+pytest
+hnswlib==0.8.0
+torch>=2.2
+transformers>=4.40
+librosa>=0.10
+soundfile>=0.12
