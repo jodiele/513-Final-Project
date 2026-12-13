@@ -33,3 +33,6 @@ models/
 # Temporary files
 *.tmp
 *.log
+
+# External datasets
+datasets/
