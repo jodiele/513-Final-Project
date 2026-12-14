@@ -33,3 +33,9 @@ models/
 # Temporary files
 *.tmp
 *.log
+
+# Raw downloaded datasets
+data/raw/
+
+# Synthetic benchmark data
+data/synthetic/
