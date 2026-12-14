@@ -12,7 +12,7 @@ python-dateutil==4.0.0
 tzdata==2026.6
 pytest
 hnswlib==0.8.0
-torch>=2.2
-transformers>=4.40
-librosa>=0.10
-soundfile>=0.12
+torch==2.15.0
+transformers==5.27.1
+librosa==1.0.1
+soundfile==0.14.0
