@@ -36,3 +36,6 @@ models/
 
 # Raw downloaded datasets
 data/raw/
+
+# Synthetic benchmark data
+data/synthetic/
