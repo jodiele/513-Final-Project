@@ -2,7 +2,7 @@
 
     python main.py                         # db> prompt
     python main.py -c "FIND IMAGE WHERE camera = 'drone' LIMIT 5"
-    python main.py --catalog data/synth/catalog.json --embeddings data/synth/embeddings
+    python main.py --catalog data/synthetic/catalog.json --embeddings data/synthetic/embeddings
 
 Each query prints its rows, the plan the planner picked, the latency, and how
 much work it did (records examined, vector candidates examined, index probes).
