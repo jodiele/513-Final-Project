@@ -1,0 +1,3 @@
+p50_ms,p95_ms,mean_ms,n,workload,plan,avg_records_examined,avg_candidates,avg_rows
+0.0065,0.0071,0.0065,100,W1 GET by id,hash index,1.0,0.0,1.0
+2.8341,2.8798,2.8389,100,W1 GET by id,full scan,7000.0,0.0,1.0

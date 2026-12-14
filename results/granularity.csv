@@ -1,0 +1,3 @@
+granularity,n_vectors,exact_p50_ms,hnsw_p50_ms,hnsw_recall_at_10,hnsw_build_s,vectors_mb,hnsw_mb
+whole clip (5 s),2000,0.0401,0.1802,1.0,0.863,4.1,4.39
+segment (1 s),10000,0.3876,0.184,0.911,6.023,20.48,21.97

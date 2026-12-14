@@ -1,0 +1,4 @@
+item,value
+"database open time (s), incl. HNSW builds",9.13
+peak RSS after opening real database (MB),261.0
+peak RSS at end of benchmark (MB),1940.5

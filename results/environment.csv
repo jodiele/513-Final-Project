@@ -1,0 +1,8 @@
+key,value
+cpu,Apple M3
+cores,8
+memory_gb,16
+os,macOS-26.7.3-arm64-arm-64bit-Mach-O
+python,3.15.0
+numpy,2.4.6
+hnswlib,0.8.0
