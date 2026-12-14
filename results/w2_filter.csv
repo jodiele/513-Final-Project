@@ -1,0 +1,5 @@
+p50_ms,p95_ms,mean_ms,n,workload,plan,avg_records_examined,avg_candidates,avg_rows
+0.4601,0.4837,0.4647,100,W2 drone AND ts>=2026-01-01,hash index,257.0,0.0,100.0
+2.973,3.029,2.9825,100,W2 drone AND ts>=2026-01-01,full scan,7000.0,0.0,100.0
+0.4714,0.5073,0.476,100,W2 phone,hash index,2001.0,0.0,100.0
+2.6134,2.7631,2.6375,100,W2 phone,full scan,7000.0,0.0,100.0

@@ -1,0 +1,2 @@
+p50_ms,p95_ms,mean_ms,n,workload,n_vectors,avg_candidates,recall_at_10,build_s,index_mb
+0.0801,0.0935,0.0787,100,W3 exact top-10,5000,5000,1.0,0.0023,10.24

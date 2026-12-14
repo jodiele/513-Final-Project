@@ -1,0 +1,13 @@
+item,mb
+media: audio (ESC-50 wav),882.09
+media: images (CIFAR-10 png),11.35
+"catalog.json (7,000 records)",2.37
+"embeddings (image, audio, segments)",35.06
+synthetic 100k (catalog + embeddings),236.71
+hash index on object_id (in memory),1.08
+hash index on category (in memory),0.06
+hash index on camera (in memory),0.04
+hash index on device (in memory),0.02
+HNSW image graph overhead (in memory),0.74
+HNSW audio graph overhead (in memory),0.3
+HNSW segment graph overhead (in memory),1.49

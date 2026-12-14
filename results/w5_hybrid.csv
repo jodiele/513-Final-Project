@@ -1,0 +1,7 @@
+p50_ms,p95_ms,mean_ms,n,workload,plan,avg_records_examined,avg_candidates,avg_rows,recall_at_10
+0.1578,0.1725,0.1615,100,W5 drone (~5%),filter-first,257.0,257.0,10.0,1.0
+0.8439,1.0208,0.8385,100,W5 drone (~5%),vector-first,192.3,581.1,10.0,1.0
+0.1554,0.1641,0.1571,100,W5 drone (~5%),planner choice: hybrid filter-first,257.0,257.0,10.0,1.0
+0.8765,1.0021,0.8924,100,W5 phone (~40%),filter-first,2001.0,2001.0,10.0,1.0
+0.2655,0.3385,0.2692,100,W5 phone (~40%),vector-first,25.3,130.9,10.0,0.999
+0.2656,0.3621,0.2715,100,W5 phone (~40%),planner choice: hybrid vector-first,25.3,130.9,10.0,0.999
